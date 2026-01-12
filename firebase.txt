@@ -1,0 +1,45 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyA_k_ljAI82RH8TpEjlocfDfU4WDCOxfB8",
+  authDomain: "movie-parejas.firebaseapp.com",
+  projectId: "movie-parejas",
+  storageBucket: "movie-parejas.firebasestorage.app",
+  messagingSenderId: "599992011798",
+  appId: "1:599992011798:web:beafb04dc9d721c3517937"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+
+
+
+
+
+
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if
+          request.time < timestamp.date(2026, 2, 3);
+    }
+  }
+}
+
+
+
+
+
+service_id=service_des0a43
+
+public key= gz1zBXbdiabIiCiD4
+
+template_id =template_6xne9cr
+
